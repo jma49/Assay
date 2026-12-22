@@ -63,7 +63,7 @@
     "@upstash/qstash": "^2.12.0",
     "@upstash/redis": "^1.39.0",
     "ai": "^7.0.126",
-    "better-auth": "^1.7.6",
+    "better-auth": "^1.7.31",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cron-parser": "^5.10.1",
