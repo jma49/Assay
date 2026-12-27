@@ -13,6 +13,14 @@ Sentry.init({
   // Error tracking only. PII is not attached to events by default.
   tracesSampleRate: 0,
   replaysSessionSampleRate: 0,
+  // CSP blocks of third-party requests are the policy working as intended,
+  // not app errors; they otherwise drown the weekly report (189 of 192
+  // errors in the Dec 18-25 report). The CSP itself is unchanged.
+  ignoreErrors: [
+    /Content Security Policy/,
+    /perf-placeholder\.supabase\.invalid/,
+    /static\.cloudflareinsights\.com/,
+  ],
 });
 
 // Reports client-side navigations as breadcrumbs.
